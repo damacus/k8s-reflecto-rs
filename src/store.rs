@@ -125,7 +125,7 @@ where
 
     async fn patch(&self, id: &NsName, patch: serde_json::Value) -> Result<(), ApiError> {
         // JSON Patch (RFC 6902) — same verb as upstream's JsonPatchDocument.
-        let patch = serde_json::from_value::<json_patch::Patch>(patch)
+        let patch = serde_json::from_value(patch)
             .map_err(|e| ApiError::Other(format!("invalid patch document: {e}")))?;
         self.ns_api(&id.namespace)
             .patch(&id.name, &PatchParams::default(), &Patch::Json::<K>(patch))
