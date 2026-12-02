@@ -20,7 +20,7 @@
       "description": "Automerge toolchain/base-image pins within the same major",
       "matchManagers": [
         "dockerfile",
-        "rust"
+        "rust-toolchain"
       ],
       "matchUpdateTypes": [
         "minor",
