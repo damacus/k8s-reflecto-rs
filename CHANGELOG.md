@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.5...v0.1.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate k8s-openapi to 0.29.0 ([#18](https://github.com/damacus/k8s-reflecto-rs/issues/18)) ([63bae6e](https://github.com/damacus/k8s-reflecto-rs/commit/63bae6ea76ad6ce390698b59ec35d5f610622308))
+* **deps:** use kube’s JSON Patch type ([4ef966e](https://github.com/damacus/k8s-reflecto-rs/commit/4ef966e91de0d59a0a7777ecff83e6b4b03fa2ae))
+
 ## [0.1.5](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.4...v0.1.5) (2026-10-05)
 
 
