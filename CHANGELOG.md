@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.6...v0.1.7) (2026-12-03)
+
+
+### Bug Fixes
+
+* use Renovate rust-toolchain manager ([#25](https://github.com/damacus/k8s-reflecto-rs/issues/25)) ([c55b211](https://github.com/damacus/k8s-reflecto-rs/commit/c55b21188d050f5980d64d92d42686184368b909))
+
 ## [0.1.6](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.5...v0.1.6) (2026-12-02)
 
 
