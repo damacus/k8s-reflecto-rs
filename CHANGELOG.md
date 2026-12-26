@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.7...v0.1.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* gate Renovate automerge on age and CI ([c82cc78](https://github.com/damacus/k8s-reflecto-rs/commit/c82cc787f22b9e59680758b682b6d6cb0c9c63d8))
+
 ## [0.1.7](https://github.com/damacus/k8s-reflecto-rs/compare/v0.1.6...v0.1.7) (2026-12-09)
 
 
